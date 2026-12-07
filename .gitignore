@@ -1,0 +1,16 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+__pycache__/
+
+# Release keys and local config must never enter the repository.
+*.p12
+*.idsig
+*.apk
+keystore.properties
+.env
+.env.*
