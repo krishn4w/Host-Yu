@@ -10,7 +10,18 @@ A local web and Python development workspace for Android.
 
 [Features](#workspace) · [Screenshots](#on-device) · [Quick start](#quick-start) · [Release](#release)
 
+
+**[Download v1.0.0 APK · 13.15 MB](https://github.com/krishn4w/Host-Yu/releases/download/v1.0.0/Host-Yu-1.0.0-arm64.apk)** (authorized repository users only)
+
+SHA-256 (GitHub release asset metadata):
+
+```text
+da8791d078bb51f12d48b2ffc3bcdbb0126df3070b34fe2c722c23354dea2761
+```
+
 </div>
+
+<img src="docs/overview.svg" width="100%" alt="Import, host, develop and inspect"/>
 
 ## Workspace
 
@@ -109,7 +120,7 @@ LAN hosting uses plain HTTP without a login. Devices on the network may access s
 
 ## Release
 
-**Host-Yu 1.0.0** — private launch preparation. The signed production APK is not yet published. No unsigned or test APK download is offered.
+**Host-Yu 1.0.0** — private release. The release notes report a signed arm64 APK. Repository access is required; independent signature and physical device acceptance checks remain separate.
 
 [Releases](https://github.com/krishn4w/Host-Yu/releases)
 
@@ -123,3 +134,6 @@ LAN hosting uses plain HTTP without a login. Devices on the network may access s
 An independent project by [KRISHN4W](https://github.com/krishn4w).
 
 </div>
+
+
+<sub>Part of the [KRISHN4W product collection](https://github.com/krishn4w#products). Documentation refreshed 7 December 2026.</sub>
