@@ -1,95 +1,76 @@
 <div align="center">
 <img src="docs/banner.svg" width="100%" alt="Host-Yu — Your portable server"/>
 
-<strong>Import. Host. Develop.</strong>
+# Host-Yu
 
-A local web and Python workbench for Android.
+**A local web and Python workbench for Android.**
+
+Import a small project, host it on your phone, or edit its files without a PC.
+
+*Created by krishn4w*
 
 `Android 8+` · `ARM64` · `Python 3.11` · `1.0.0`
 
-[Features](#workspace) · [Quick start](#quick-start) · [Privacy Policy](PRIVACY.md) · [Terms](TERMS.md) · [Release](#release)
-
+[Features](#what-it-does) · [Screenshots](#on-device) · [Privacy Policy](PRIVACY.md) · [Terms and Conditions](TERMS.md) · [Build and signing](docs/RELEASE.md) · [GitHub support](https://github.com/krishn4w)
 </div>
 
-## Workspace
+## What it does
 
-| Instrument | What it does |
-| :--- | :--- |
-| Local server | Host HTML, CSS, JavaScript and compatible Flask/WSGI projects. |
-| Project manager | Import files, folders or ZIPs; retain sibling website assets. |
-| Code workspace | Create and edit UTF-8 files, organize folders and use up to 12 tabs. |
-| Python console | Run trusted scripts, inspect output and reply to input() prompts. |
-| Developer tools | Copy URLs, check responses, view logs and configure hosting. |
-| File tools | Browse ZIP/JAR/AAR contents; open supported binary files in compatible apps. |
-
-### 01 / Host your code
-
-Import a supported project, choose its entry point and press **Host**. Open the local address in your browser. Localhost is the default; enable LAN access only for the project you intend to share on your network.
-
-### 02 / Edit and organize
-
-Use Explorer to create files and folders, open code, manage tabs and save changes. Export individual files or the workspace as a ZIP. Existing files imported through Android's picker are edited as copies.
-
-### 03 / Python on Android
-
-The Python 3.11 runtime supports compatible Flask/WSGI projects and ordinary trusted scripts. The interactive console supports output and replies to input prompts. Java files are editable, not runnable or compilable.
-
-### 04 / Monitor and configure
-
-Check the server response, view and copy logs, start or stop projects, and open the browser directly. Set the project's hosting configuration and enable LAN access when appropriate.
-
-### 05 / Make it yours
-
-Black AMOLED, Dark Blue and White themes, an adaptive server globe mark, GitHub support, and offline privacy and terms pages.
+- Imports HTML, compatible Flask/WSGI Python, website folders, and project ZIPs. Website imports retain sibling assets even when the entry page is nested.
+- Hosts on this phone by default. Enable LAN per project to let other devices on the same network connect. Running projects have local URL copying, a response check, and logs.
+- Runs a trusted ordinary Python script in the Python console, with interactive input and output.
+- Creates UTF-8 code/text files and folders. Explorer displays the project tree and up to 12 editor tabs. Save into the workspace or export one file or a ZIP.
+- Browses ZIP/JAR/AAR archive contents without running anything. Common PDF, Office, image, audio, video and other archive formats open in a compatible app on the device.
+- Offers Black AMOLED, Dark Blue, and White themes, plus GitHub support and offline privacy and terms pages in Settings.
 
 ## On device
 
-The launch package includes six genuine 674 × 1536 device captures: Home, Projects, Code workspace, Python console, Developer tools and Settings. The LAN address is masked in the Developer tools screenshot. Full-resolution image transfer to GitHub is pending; no compressed strips or broken image links are used.
+Real device screenshots supplied by the developer, preserved at 674 × 1536 pixels. Tap any image to view the original-size capture. The LAN address in Developer tools is masked.
 
-## Quick start
+<table>
+<tr>
+<td align="center" width="50%"><strong>Home dashboard</strong><br/><a href="docs/screenshots/01-home.webp"><img src="docs/screenshots/01-home.webp" width="300" alt="Home dashboard"/></a></td>
+<td align="center" width="50%"><strong>Project management</strong><br/><a href="docs/screenshots/02-projects.webp"><img src="docs/screenshots/02-projects.webp" width="300" alt="Project management"/></a></td>
+</tr>
+<tr>
+<td align="center" width="50%"><strong>Code workspace</strong><br/><a href="docs/screenshots/03-workspace.webp"><img src="docs/screenshots/03-workspace.webp" width="300" alt="Code workspace"/></a></td>
+<td align="center" width="50%"><strong>Python console and logs</strong><br/><a href="docs/screenshots/04-console.webp"><img src="docs/screenshots/04-console.webp" width="300" alt="Python console and logs"/></a></td>
+</tr>
+<tr>
+<td align="center" width="50%"><strong>Developer tools</strong><br/><a href="docs/screenshots/05-tools.png"><img src="docs/screenshots/05-tools.png" width="300" alt="Developer tools"/></a></td>
+<td align="center" width="50%"><strong>Settings and themes</strong><br/><a href="docs/screenshots/06-settings.webp"><img src="docs/screenshots/06-settings.webp" width="300" alt="Settings and themes"/></a></td>
+</tr>
+</table>
 
-1. **Home → Import project:** choose a website or Python entry, ZIP, or folder. Select the entire project for separate CSS and JavaScript assets.
-2. Press **Host**, then **Open in browser**. For a workspace file, save it and use **Host saved file**.
-3. For regular Python scripts, use **Code workspace → More → Run current Python file**.
-4. In **Explorer**, create text files and folders; use **Save** for in-place saving or file/ZIP export.
+## On your phone
+
+1. **Home → Import project** picks a website or Python entry, ZIP, or folder. Pick the whole project when CSS and JavaScript live in separate files.
+2. Press **Host**, then **Open in browser**. For a workspace file, use **Host saved file** to choose the HTML or Flask/WSGI entry after saving.
+3. For regular scripts, use **Code workspace → More → Run current Python file**.
+4. For code, use **Code workspace → Explorer**. **New** makes a text file or folder; **Save** offers in-place save, single-file export, and workspace ZIP export.
 
 ## Limits and privacy
 
-Only UTF-8 text up to 512 KiB is editable. APK imports and previews are blocked. ZIP import and workspace export are limited to 256 MiB and 10,000 entries. A compatible viewer is needed for other binary formats. Unsaved edits may be lost if Android stops the app. Exports may contain hidden source files such as .env; inspect them before sharing.
+Only UTF-8 text up to 512 KiB is editable. Java sources can be edited but not compiled or run. APK imports and previews are blocked. A compatible viewer is required to open binary formats other than the supported archive listings. ZIP import and workspace export are limited to 256 MiB of data and 10,000 entries. Unsaved edits do not survive Android killing the app. Existing files imported through the picker are edited as copies. Exports can include hidden source files such as `.env`; check them before sharing.
 
-Local hosting uses plain HTTP without a login. LAN access makes served content reachable to other devices on the network; do not host secrets or personal data. Host-Yu does not provide public HTTPS tunnels or domain registration. Run only Python code you trust because it executes with the app's permissions.
+Localhost is the default. LAN uses plain HTTP without a login: devices able to reach the host may be able to see its served files. Host-Yu doesn’t provide a public HTTPS tunnel or domain registration. Run only Python code you trust: it runs with Host-Yu’s app permissions.
 
-[Privacy Policy](PRIVACY.md) · [Terms and Conditions](TERMS.md)
+## Build and sign
 
-## Engineering
+The complete source kit is still awaiting upload to this repository. Its build requires Android 8.0+ (API 26); this release APK is arm64. Build with JDK 17, Android SDK 35 and Build Tools 35.0.0, Python 3.11, and Gradle 8.9:
 
-| Property | Value |
-| :--- | :--- |
-| Application ID | `dev.hostyu` |
-| Android | 8.0+ / API 26 |
-| Target / compile SDK | 35 |
-| Version / code | 1.0.0 / 12 |
-| Architecture | arm64-v8a |
-| Runtime | Python 3.11 via Chaquopy; Flask 3.1.2 |
-| Native source | Java 17 |
+```sh
+gradle assembleRelease
+```
 
-The local source kit uses Gradle 8.9, JDK 17, Android SDK 35 and Build Tools 35.0.0. Its complete source, examples and tests are awaiting repository transfer. The build instructions in [docs/RELEASE.md](docs/RELEASE.md) apply to that complete kit.
+The output is `app/build/outputs/apk/release/app-release-unsigned.apk`. Sign a copy with your own release keystore before installing or distributing it. Keep the signing key backed up and out of GitHub. The release app ID is `dev.hostyu`; the recent Host-Yu Files preview uses a different ID. Keep them installed if you need their projects and export those projects first.
 
-## Verification
+### Phone acceptance check
 
-**12 / 12 supplied host-side test programs passed** under a UTF-8 locale. An initial Unicode path test failed in the default locale; rerunning with UTF-8 passed without source changes. This is not an independent Android build or signed-device acceptance test.
+After signing, confirm the adaptive Home mark in all themes. Import a website with nested CSS/JS, start/stop localhost, and open the bundled example or a trusted Flask sample. In Explorer create and export a nested text file and try a PDF viewer. Verify the GitHub link, creator credit, and both policy screens. Check APK rejection using a file selected inside Host-Yu.
 
-[Verification report](docs/VERIFICATION.md)
+The GitHub mark is from Primer Octicons; its notice is bundled in the app and source.
 
-## Release
+## Verification and release status
 
-**Host-Yu 1.0.0 · Private launch preparation**
-
-The signed arm64 APK is not published. No unsigned or test APK download is offered. Complete source and original-resolution image uploads remain pending. [Changelog](CHANGELOG.md) · [Release checklist](docs/RELEASE.md)
-
----
-
-<div align="center">
-<strong>Host-Yu — Your portable server.</strong><br/>
-An independent project by <a href="https://github.com/krishn4w">KRISHN4W</a>.
-</div>
+All twelve supplied host-side test programs passed with a UTF-8 locale. An initial default-locale run stopped at a Unicode path test; rerunning with `LC_ALL=C.UTF-8` passed. This is not an independent Android build or a signed-APK acceptance test. No signed APK has been published. The unsigned APK checksum supplied in the complete launch kit is metadata, not independently verified. Public distribution awaits signing and the owner's approval.
